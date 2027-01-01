@@ -1,5 +1,5 @@
 function toCase(text) {
-  if (typeof text !== "string") {
+  if (typeof text !== "string" || text === "") {
     return "-";
   }
   return `${text.toLowerCase()}-${text.toUpperCase()}`;
